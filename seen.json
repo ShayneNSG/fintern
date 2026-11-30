@@ -1977,7 +1977,7 @@
     "source": "workday",
     "first_seen": "2026-09-14",
     "posted_at": "2026-10-27",
-    "active": true
+    "active": false
   },
   "workday:bmo:R260026741": {
     "id": "workday:bmo:R260026741",
@@ -1988,7 +1988,7 @@
     "source": "workday",
     "first_seen": "2026-09-14",
     "posted_at": "2026-10-27",
-    "active": true
+    "active": false
   },
   "workday:bmo:R260026751": {
     "id": "workday:bmo:R260026751",
@@ -2031,7 +2031,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Illinois-Summer-2028-Internship---Investment-Banking_R260030094",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030101": {
@@ -2042,18 +2042,18 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Indiana--Chicago--Summer-2028-Internship---Investment-Banking_R260030101",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030103": {
     "id": "workday:bmo:R260030103",
     "company": "BMO",
     "title": "Michigan Summer 2028 Internship - Investment Banking",
-    "location": "2 Locations",
+    "location": "New York, NY, USA; Chicago, IL, USA; United States of America",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Michigan-Summer-2028-Internship---Investment-Banking_R260030103",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030128": {
@@ -2064,7 +2064,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Indiana--New-York--Summer-2028-Internship---Investment-Banking_R260030128",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030284": {
@@ -2075,7 +2075,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Baruch-Summer-2028-Internship---Investment-Banking_R260030284",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030287": {
@@ -2086,7 +2086,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Georgetown-Summer-2028-Internship---Investment-Banking_R260030287",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030291": {
@@ -2097,7 +2097,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Yale-Summer-2028-Internship---Investment-Banking_R260030291",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030295": {
@@ -2108,7 +2108,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Villanova-Summer-2028-Internship---Investment-Banking_R260030295",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030296": {
@@ -2119,7 +2119,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Penn-State-Summer-2028-Internship---Investment-Banking_R260030296",
     "source": "workday",
     "first_seen": "2026-11-03",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030298": {
@@ -2130,7 +2130,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Williams-College-Summer-2028-Internship---Investment-Banking_R260030298",
     "source": "workday",
     "first_seen": "2026-11-03",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030595": {
@@ -2141,7 +2141,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Iowa-Summer-2028-Internship---Investment-Banking_R260030595",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030605": {
@@ -2152,29 +2152,29 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Notre-Dame-Summer-2028-Internship---Investment-Banking_R260030605",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030607": {
     "id": "workday:bmo:R260030607",
     "company": "BMO",
     "title": "Wisconsin Summer 2028 Internship - Investment Banking",
-    "location": "2 Locations",
+    "location": "Chicago, IL, USA; New York, NY, USA; United States of America",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Wisconsin-Summer-2028-Internship---Investment-Banking_R260030607",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030620": {
     "id": "workday:bmo:R260030620",
     "company": "BMO",
     "title": "UT @ Austin Summer 2028 Internship - Investment Banking",
-    "location": "2 Locations",
+    "location": "Chicago, IL, USA; New York, NY, USA; United States of America",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/UT---Austin-Summer-2028-Internship---Investment-Banking_R260030620",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-03",
+    "posted_at": "2026-11-02",
     "active": true
   },
   "workday:bmo:R260030846": {
@@ -2185,7 +2185,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/San-Francisco-CA-USA/San-Francisco---Summer-2028-Internship---Investment-Banking---Financial-Sponsors-Group_R260030846",
     "source": "workday",
     "first_seen": "2026-11-04",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:bmo:R260030865": {
@@ -2196,7 +2196,7 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/US-Banking-Ignite-Internship-Program---Summer-2027_R260030865-2",
     "source": "workday",
     "first_seen": "2026-11-04",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:bmo:R260031397": {
@@ -2207,7 +2207,51 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Treasury---Payment-Solutions-Strategy-Intern--Summer-2027--10-weeks-_R260031397-1",
     "source": "workday",
     "first_seen": "2026-11-10",
-    "posted_at": "2026-11-11",
+    "posted_at": "2026-11-10",
+    "active": true
+  },
+  "workday:bmo:R260031876": {
+    "id": "workday:bmo:R260031876",
+    "company": "BMO",
+    "title": "Middle Market M&A Internship - Minneapolis, MN (Summer 2028)",
+    "location": "Minneapolis, MN, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Middle-Market-M-A-Internship---Minneapolis--MN--Summer-2028-_R260031876-2",
+    "source": "workday",
+    "first_seen": "2026-11-30",
+    "posted_at": "2026-11-17",
+    "active": true
+  },
+  "workday:bmo:R260031878": {
+    "id": "workday:bmo:R260031878",
+    "company": "BMO",
+    "title": "Middle Market M&A Internship - Seattle, WA (Summer 2028)",
+    "location": "Seattle, WA, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Seattle-WA-USA/Middle-Market-M-A-Internship---Seattle--WA--Summer-2028-_R260031878-1",
+    "source": "workday",
+    "first_seen": "2026-11-30",
+    "posted_at": "2026-11-17",
+    "active": true
+  },
+  "workday:bmo:R260032076": {
+    "id": "workday:bmo:R260032076",
+    "company": "BMO",
+    "title": "Commercial Credit Analyst Internship - Minneapolis, MN (Summer 2027)- Rising Juniors Only",
+    "location": "Minneapolis, MN, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Commercial-Credit-Analyst-Internship---Minneapolis--MN--Summer-2027---Rising-Juniors-Only_R260032076-1",
+    "source": "workday",
+    "first_seen": "2026-11-30",
+    "posted_at": "2026-11-19",
+    "active": true
+  },
+  "workday:bmo:R260032926": {
+    "id": "workday:bmo:R260032926",
+    "company": "BMO",
+    "title": "Global Markets Technical Summer Analyst 2028 Internship - New York",
+    "location": "New York, NY, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
+    "source": "workday",
+    "first_seen": "2026-11-30",
+    "posted_at": "2026-11-30",
     "active": true
   },
   "workday:capital-one:R243855": {
@@ -2328,7 +2372,7 @@
     "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-Internship-Program---Red-Seat-Ventures---New-York_R50034270",
     "source": "workday",
     "first_seen": "2026-11-24",
-    "posted_at": "2026-11-19",
+    "posted_at": "2026-11-18",
     "active": true
   },
   "workday:fti-consulting:JR260336": {
@@ -4693,7 +4737,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/Houston-Texas-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst_R-0000191659",
     "source": "workday",
     "first_seen": "2026-11-01",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:rbc:R-0000191660": {
@@ -4715,7 +4759,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst_R-0000191661",
     "source": "workday",
     "first_seen": "2026-11-01",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:rbc:R-0000191700": {
@@ -4726,7 +4770,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/Dallas-Texas-United-States-of-America/XMLNAME-2028-Capital-Markets--Real-Estate-Capital-Partners-Summer-Analyst_R-0000191700",
     "source": "workday",
     "first_seen": "2026-11-01",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:rbc:R-0000191757": {
@@ -4737,7 +4781,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Markets-Sales---Trading-Analyst_R-0000191757-1",
     "source": "workday",
     "first_seen": "2026-11-10",
-    "posted_at": "2026-11-11",
+    "posted_at": "2026-11-10",
     "active": true
   },
   "workday:rbc:R-0000191762": {
@@ -4748,7 +4792,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Markets-Origination-Summer-Analyst_R-0000191762-1",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:rbc:R-0000192008": {
@@ -4759,7 +4803,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/San-Francisco-California-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst---San-Francisco-M-A_R-0000192008",
     "source": "workday",
     "first_seen": "2026-11-04",
-    "posted_at": "2026-11-05",
+    "posted_at": "2026-11-04",
     "active": true
   },
   "workday:rothschild:JR016376": {
