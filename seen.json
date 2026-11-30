@@ -3154,7 +3154,7 @@
     "source": "workday",
     "first_seen": "2026-11-17",
     "posted_at": "2026-11-17",
-    "active": true
+    "active": false
   },
   "workday:piper-sandler:R-100690": {
     "id": "workday:piper-sandler:R-100690",
