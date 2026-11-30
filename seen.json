@@ -833,7 +833,7 @@
     "source": "workday",
     "first_seen": "2026-10-13",
     "posted_at": "2026-10-14",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261160": {
     "id": "workday:baird:R20261160",
