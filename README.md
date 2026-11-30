@@ -53,8 +53,8 @@ Want a company added? Open a PR against `companies.json`.
 |---|---|---|---|---|
 | BMO | Global Markets Technical Summer Analyst 2028 Internship - New York | New York, NY, USA | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926) |
 | BMO | Commercial Credit Analyst Internship - Minneapolis, MN (Summer 2027)- Rising Juniors Only | Minneapolis, MN, USA | 2026-11-19 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Commercial-Credit-Analyst-Internship---Minneapolis--MN--Summer-2027---Rising-Juniors-Only_R260032076-1) |
-| BMO | Middle Market M&A Internship - Seattle, WA (Summer 2028) | Seattle, WA, USA | 2026-11-17 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Seattle-WA-USA/Middle-Market-M-A-Internship---Seattle--WA--Summer-2028-_R260031878-1) |
 | BMO | Middle Market M&A Internship - Minneapolis, MN (Summer 2028) | Minneapolis, MN, USA | 2026-11-17 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Middle-Market-M-A-Internship---Minneapolis--MN--Summer-2028-_R260031876-2) |
+| BMO | Middle Market M&A Internship - Seattle, WA (Summer 2028) | Seattle, WA, USA | 2026-11-17 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Seattle-WA-USA/Middle-Market-M-A-Internship---Seattle--WA--Summer-2028-_R260031878-1) |
 | Baird | Internship - PWM Investment Solutions (Year-Round)) | WI-Milwaukee | 2026-11-25 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---PWM-Investment-Solutions--Year-Round--_R20261339-1) |
 | Baird | Internship – Private Wealth Management (Abilene, TX Summer 2027) | TX-Abilene | 2026-11-24 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1) |
 | Santander | 2028 Investment Banking Summer Analyst - Los Angeles | UCM - Los Angeles | 2026-11-24 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---Los-Angeles/XMLNAME-2028-Investment-Banking-Summer-Analyst---Los-Angeles_Req1636509) |
@@ -123,4 +123,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-11-30 10:38 AM PT. 71 active postings.
+Last updated: 2026-11-30 11:07 AM PT. 71 active postings.
