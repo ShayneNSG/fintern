@@ -459,7 +459,7 @@
     "source": "workday",
     "first_seen": "2026-10-01",
     "posted_at": "2026-10-06",
-    "active": true
+    "active": false
   },
   "workday:accenture:R00369309": {
     "id": "workday:accenture:R00369309",
@@ -758,6 +758,17 @@
     "posted_at": "2026-10-02",
     "active": true
   },
+  "workday:baird:R20261104": {
+    "id": "workday:baird:R20261104",
+    "company": "Baird",
+    "title": "Internship – Private Wealth Management (Cleveland, OH Summer 2027)",
+    "location": "OH-Cleveland",
+    "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/OH-Cleveland/Internship---Private-Wealth-Management--Cleveland--OH-Summer-2027-_R20261104-2",
+    "source": "workday",
+    "first_seen": "2026-11-30",
+    "posted_at": "2026-11-02",
+    "active": true
+  },
   "workday:baird:R20261105": {
     "id": "workday:baird:R20261105",
     "company": "Baird",
@@ -844,7 +855,7 @@
     "source": "workday",
     "first_seen": "2026-10-13",
     "posted_at": "2026-10-14",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261183": {
     "id": "workday:baird:R20261183",
