@@ -2115,7 +2115,7 @@
     "id": "workday:bmo:R260030103",
     "company": "BMO",
     "title": "Michigan Summer 2028 Internship - Investment Banking",
-    "location": "New York, NY, USA; Chicago, IL, USA; United States of America",
+    "location": "2 Locations",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Michigan-Summer-2028-Internship---Investment-Banking_R260030103",
     "source": "workday",
     "first_seen": "2026-11-02",
@@ -2214,7 +2214,7 @@
     "id": "workday:bmo:R260030605",
     "company": "BMO",
     "title": "Notre Dame Summer 2028 Internship - Investment Banking",
-    "location": "2 Locations",
+    "location": "Chicago, IL, USA; New York, NY, USA; United States of America",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Notre-Dame-Summer-2028-Internship---Investment-Banking_R260030605",
     "source": "workday",
     "first_seen": "2026-11-02",
@@ -2225,7 +2225,7 @@
     "id": "workday:bmo:R260030607",
     "company": "BMO",
     "title": "Wisconsin Summer 2028 Internship - Investment Banking",
-    "location": "Chicago, IL, USA; New York, NY, USA; United States of America",
+    "location": "2 Locations",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Wisconsin-Summer-2028-Internship---Investment-Banking_R260030607",
     "source": "workday",
     "first_seen": "2026-11-02",
@@ -2236,7 +2236,7 @@
     "id": "workday:bmo:R260030620",
     "company": "BMO",
     "title": "UT @ Austin Summer 2028 Internship - Investment Banking",
-    "location": "Chicago, IL, USA; New York, NY, USA; United States of America",
+    "location": "2 Locations",
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/UT---Austin-Summer-2028-Internship---Investment-Banking_R260030620",
     "source": "workday",
     "first_seen": "2026-11-02",
@@ -2317,6 +2317,17 @@
     "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
     "source": "workday",
     "first_seen": "2026-11-30",
+    "posted_at": "2026-11-30",
+    "active": true
+  },
+  "workday:bmo:R260032927": {
+    "id": "workday:bmo:R260032927",
+    "company": "BMO",
+    "title": "Global Markets Summer Analyst 2028 Internship - New York",
+    "location": "New York, NY, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Summer-Analyst-2028-Internship---New-York_R260032927-1",
+    "source": "workday",
+    "first_seen": "2026-12-01",
     "posted_at": "2026-11-30",
     "active": true
   },
@@ -5004,6 +5015,17 @@
     "posted_at": "2026-10-29",
     "active": false
   },
+  "workday:santander:Req1629548": {
+    "id": "workday:santander:Req1629548",
+    "company": "Santander",
+    "title": "2027 Auto Financial Planning & Analysis Summer Analyst Program - Dallas",
+    "location": "Dallas",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Dallas/XMLNAME-2027-Auto-Financial-Planning---Analysis-Summer-Analyst-Program---Dallas_Req1629548",
+    "source": "workday",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01",
+    "active": true
+  },
   "workday:santander:Req1632817": {
     "id": "workday:santander:Req1632817",
     "company": "Santander",
@@ -5089,7 +5111,7 @@
     "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2028-Investment-Banking-Summer-Analyst---New-York_Req1636385",
     "source": "workday",
     "first_seen": "2026-11-24",
-    "posted_at": "2026-11-23",
+    "posted_at": "2026-11-30",
     "active": true
   },
   "workday:santander:Req1636509": {
@@ -5100,7 +5122,7 @@
     "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---Los-Angeles/XMLNAME-2028-Investment-Banking-Summer-Analyst---Los-Angeles_Req1636509",
     "source": "workday",
     "first_seen": "2026-11-24",
-    "posted_at": "2026-11-24",
+    "posted_at": "2026-11-30",
     "active": true
   },
   "workday:santander:Req1636519": {
@@ -5111,7 +5133,18 @@
     "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program---San-Francisco_Req1636519",
     "source": "workday",
     "first_seen": "2026-11-24",
-    "posted_at": "2026-11-24",
+    "posted_at": "2026-11-30",
+    "active": true
+  },
+  "workday:santander:Req1638400": {
+    "id": "workday:santander:Req1638400",
+    "company": "Santander",
+    "title": "2028 Markets (Sales & Trading) Summer Analyst Program",
+    "location": "Madison Ave Corp",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2028-Markets--Sales---Trading--Summer-Analyst-Program_Req1638400",
+    "source": "workday",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-11-30",
     "active": true
   },
   "workday:stout:r2224": {
