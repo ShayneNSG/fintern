@@ -1473,6 +1473,17 @@
     "posted_at": null,
     "active": false
   },
+  "workday:blackstone:46534": {
+    "id": "workday:blackstone:46534",
+    "company": "Blackstone",
+    "title": "2027 Corporate Affairs Summer Analyst",
+    "location": "New York",
+    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Corporate-Affairs-Summer-Analyst_46534",
+    "source": "workday",
+    "first_seen": "2026-12-01",
+    "posted_at": null,
+    "active": true
+  },
   "workday:bmo:R260024330": {
     "id": "workday:bmo:R260024330",
     "company": "BMO",
