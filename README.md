@@ -51,12 +51,12 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
 | Robinhood | Corporate Treasury Operations Intern (Summer 2027) | New York, NY; Washington, DC | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
+| Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
 | Robinhood | Finance and Strategy Intern | Menlo Park, CA; New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers | NEW YORK, NY; CHARLOTTE, NC; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) |
-| Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | WASHINGTON DC; CHICAGO, IL; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (California) | SAN FRANCISCO, CA; LOS ANGELES, CA; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) |
+| Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | WASHINGTON DC; CHICAGO, IL; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) |
 | Blackstone | 2027 Corporate Affairs Summer Analyst | New York | 2026-12-01 | [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Corporate-Affairs-Summer-Analyst_46534) |
 | BMO | Global Markets Technical Summer Analyst 2028 Internship - New York | New York, NY, USA | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926) |
 | BMO | Commercial Credit Analyst Internship - Minneapolis, MN (Summer 2027)- Rising Juniors Only | Minneapolis, MN, USA | 2026-11-19 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Commercial-Credit-Analyst-Internship---Minneapolis--MN--Summer-2027---Rising-Juniors-Only_R260032076-1) |
@@ -126,4 +126,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-01 12:37 AM PT. 74 active postings.
+Last updated: 2026-12-01 1:06 AM PT. 74 active postings.
