@@ -4759,7 +4759,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/Houston-Texas-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst_R-0000191659",
     "source": "workday",
     "first_seen": "2026-11-01",
-    "posted_at": "2026-11-04",
+    "posted_at": "2026-11-05",
     "active": true
   },
   "workday:rbc:R-0000191660": {
@@ -4781,7 +4781,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst_R-0000191661",
     "source": "workday",
     "first_seen": "2026-11-01",
-    "posted_at": "2026-11-04",
+    "posted_at": "2026-11-05",
     "active": true
   },
   "workday:rbc:R-0000191700": {
@@ -4792,7 +4792,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/Dallas-Texas-United-States-of-America/XMLNAME-2028-Capital-Markets--Real-Estate-Capital-Partners-Summer-Analyst_R-0000191700",
     "source": "workday",
     "first_seen": "2026-11-01",
-    "posted_at": "2026-11-04",
+    "posted_at": "2026-11-05",
     "active": true
   },
   "workday:rbc:R-0000191757": {
@@ -4803,7 +4803,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Markets-Sales---Trading-Analyst_R-0000191757-1",
     "source": "workday",
     "first_seen": "2026-11-10",
-    "posted_at": "2026-11-10",
+    "posted_at": "2026-11-11",
     "active": true
   },
   "workday:rbc:R-0000191762": {
@@ -4814,7 +4814,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Markets-Origination-Summer-Analyst_R-0000191762-1",
     "source": "workday",
     "first_seen": "2026-11-02",
-    "posted_at": "2026-11-04",
+    "posted_at": "2026-11-05",
     "active": true
   },
   "workday:rbc:R-0000192008": {
@@ -4825,7 +4825,7 @@
     "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/San-Francisco-California-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst---San-Francisco-M-A_R-0000192008",
     "source": "workday",
     "first_seen": "2026-11-04",
-    "posted_at": "2026-11-04",
+    "posted_at": "2026-11-05",
     "active": true
   },
   "workday:rothschild:JR016376": {
@@ -6003,6 +6003,28 @@
     "source": "workday",
     "first_seen": "2026-10-28",
     "posted_at": "2026-10-30",
+    "active": true
+  },
+  "workday:wells-fargo:R-588577": {
+    "id": "workday:wells-fargo:R-588577",
+    "company": "Wells Fargo",
+    "title": "2028 Investment Banking Summer Internship – Early Careers",
+    "location": "NEW YORK, NY; CHARLOTTE, NC; United States of America",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577",
+    "source": "workday",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01",
+    "active": true
+  },
+  "workday:wells-fargo:R-588594": {
+    "id": "workday:wells-fargo:R-588594",
+    "company": "Wells Fargo",
+    "title": "2028 Investment Banking Summer Internship – Early Careers (Chicago/DC)",
+    "location": "WASHINGTON DC; CHICAGO, IL; United States of America",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1",
+    "source": "workday",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01",
     "active": true
   }
 }
