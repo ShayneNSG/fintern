@@ -87,6 +87,39 @@
     "posted_at": "2026-11-13T16:14:12-05:00",
     "active": true
   },
+  "greenhouse:robinhood:8417835": {
+    "id": "greenhouse:robinhood:8417835",
+    "company": "Robinhood",
+    "title": "Corporate Treasury Operations Intern (Summer 2027)",
+    "location": "New York, NY; Washington, DC",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
+    "source": "greenhouse",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01T03:00:35-05:00",
+    "active": true
+  },
+  "greenhouse:robinhood:8417892": {
+    "id": "greenhouse:robinhood:8417892",
+    "company": "Robinhood",
+    "title": "Capital Markets Intern (Summer 2027)",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
+    "source": "greenhouse",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01T03:00:35-05:00",
+    "active": true
+  },
+  "greenhouse:robinhood:8421830": {
+    "id": "greenhouse:robinhood:8421830",
+    "company": "Robinhood",
+    "title": "Finance and Strategy Intern",
+    "location": "Menlo Park, CA; New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+    "source": "greenhouse",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01T03:00:35-05:00",
+    "active": true
+  },
   "greenhouse:sofi:7698678003": {
     "id": "greenhouse:sofi:7698678003",
     "company": "SoFi",
@@ -6011,6 +6044,17 @@
     "title": "2028 Investment Banking Summer Internship – Early Careers",
     "location": "NEW YORK, NY; CHARLOTTE, NC; United States of America",
     "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577",
+    "source": "workday",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01",
+    "active": true
+  },
+  "workday:wells-fargo:R-588587": {
+    "id": "workday:wells-fargo:R-588587",
+    "company": "Wells Fargo",
+    "title": "2028 Investment Banking Summer Internship – Early Careers (California)",
+    "location": "SAN FRANCISCO, CA; LOS ANGELES, CA; United States of America",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587",
     "source": "workday",
     "first_seen": "2026-12-01",
     "posted_at": "2026-12-01",
