@@ -112,12 +112,23 @@
   "greenhouse:robinhood:8421830": {
     "id": "greenhouse:robinhood:8421830",
     "company": "Robinhood",
-    "title": "Finance and Strategy Intern",
+    "title": "Finance and Strategy Intern (Summer 2027)",
     "location": "Menlo Park, CA; New York, NY",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
     "source": "greenhouse",
     "first_seen": "2026-12-01",
     "posted_at": "2026-12-01T03:00:35-05:00",
+    "active": true
+  },
+  "greenhouse:robinhood:8430220": {
+    "id": "greenhouse:robinhood:8430220",
+    "company": "Robinhood",
+    "title": "Financial Analyst Intern (Summer 2027)",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+    "source": "greenhouse",
+    "first_seen": "2026-12-01",
+    "posted_at": "2026-12-01T12:30:00-05:00",
     "active": true
   },
   "greenhouse:sofi:7698678003": {

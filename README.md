@@ -51,9 +51,10 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| Robinhood | Financial Analyst Intern (Summer 2027) | New York, NY | 2026-12-01 9:30 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
 | Robinhood | Corporate Treasury Operations Intern (Summer 2027) | New York, NY; Washington, DC | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
 | Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
-| Robinhood | Finance and Strategy Intern | Menlo Park, CA; New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
+| Robinhood | Finance and Strategy Intern (Summer 2027) | Menlo Park, CA; New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers | NEW YORK, NY; CHARLOTTE, NC; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (California) | SAN FRANCISCO, CA; LOS ANGELES, CA; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | WASHINGTON DC; CHICAGO, IL; United States of America | 2026-12-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) |
@@ -126,4 +127,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-01 9:06 AM PT. 74 active postings.
+Last updated: 2026-12-01 9:37 AM PT. 75 active postings.
