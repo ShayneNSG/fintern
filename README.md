@@ -51,10 +51,10 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| Baird | Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028) | NC-Charlotte | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356) |
-| Baird | Internship - Investment Banking Analyst, Real Estate (Summer 2028) | VA-Tysons Corner | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1) |
-| Baird | Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028) | WI-Milwaukee | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Investment-Banking-Analyst--Equity-Private-Capital-Advisory--Summer-2028-_R20261359-1) |
 | Baird | Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028) | IL-Chicago; WI-Milwaukee; United States of America | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1) |
+| Baird | Internship - Investment Banking Analyst, Real Estate (Summer 2028) | VA-Tysons Corner | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1) |
+| Baird | Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028) | NC-Charlotte | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356) |
+| Baird | Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028) | WI-Milwaukee | 2026-12-02 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Investment-Banking-Analyst--Equity-Private-Capital-Advisory--Summer-2028-_R20261359-1) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers | NEW YORK, NY; CHARLOTTE, NC; United States of America | 2026-12-02 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (California) | SAN FRANCISCO, CA; LOS ANGELES, CA; United States of America | 2026-12-02 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587) |
 | Wells Fargo | 2028 Investment Banking Summer Internship – Early Careers (Chicago/DC) | WASHINGTON DC; CHICAGO, IL; United States of America | 2026-12-02 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) |
@@ -142,4 +142,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-01 8:06 PM PT. 90 active postings.
+Last updated: 2026-12-01 8:36 PM PT. 90 active postings.
