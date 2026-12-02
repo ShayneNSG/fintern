@@ -648,6 +648,17 @@
     "posted_at": "2026-09-11",
     "active": false
   },
+  "workday:baird:R20261011": {
+    "id": "workday:baird:R20261011",
+    "company": "Baird",
+    "title": "Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)",
+    "location": "IL-Chicago; WI-Milwaukee; United States of America",
+    "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1",
+    "source": "workday",
+    "first_seen": "2026-12-02",
+    "posted_at": "2026-12-02",
+    "active": true
+  },
   "workday:baird:R20261018": {
     "id": "workday:baird:R20261018",
     "company": "Baird",
@@ -810,7 +821,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/OH-Cleveland/Internship---Private-Wealth-Management--Cleveland--OH-Summer-2027-_R20261104-2",
     "source": "workday",
     "first_seen": "2026-11-30",
-    "posted_at": "2026-11-02",
+    "posted_at": "2026-11-03",
     "active": true
   },
   "workday:baird:R20261105": {
@@ -975,7 +986,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/TX-Houston/Internship---Investment-Banking-Analyst--Energy--Summer-2028-_R20261257-1",
     "source": "workday",
     "first_seen": "2026-11-04",
-    "posted_at": "2026-11-04",
+    "posted_at": "2026-11-05",
     "active": true
   },
   "workday:baird:R20261290": {
@@ -986,7 +997,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Janesville/Internship---Private-Wealth-Management--Janesville--WI-Summer-2027-_R20261290-1",
     "source": "workday",
     "first_seen": "2026-11-12",
-    "posted_at": "2026-11-12",
+    "posted_at": "2026-11-13",
     "active": true
   },
   "workday:baird:R20261291": {
@@ -997,7 +1008,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/IL-Rockford/Internship---Private-Wealth-Management--Rockford--IL-Summer-2027-_R20261291-1",
     "source": "workday",
     "first_seen": "2026-11-12",
-    "posted_at": "2026-11-12",
+    "posted_at": "2026-11-13",
     "active": true
   },
   "workday:baird:R20261305": {
@@ -1008,7 +1019,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/PA-Blue-Bell/Internship---Private-Wealth-Management--Blue-Bell--PA-Summer-2027-_R20261305-1",
     "source": "workday",
     "first_seen": "2026-11-17",
-    "posted_at": "2026-11-16",
+    "posted_at": "2026-11-17",
     "active": true
   },
   "workday:baird:R20261336": {
@@ -1019,7 +1030,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/TX-Abilene/Internship---Private-Wealth-Management--Abilene--TX-Summer-2027-_R20261336-1",
     "source": "workday",
     "first_seen": "2026-11-25",
-    "posted_at": "2026-11-24",
+    "posted_at": "2026-11-25",
     "active": true
   },
   "workday:baird:R20261339": {
@@ -1030,7 +1041,40 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---PWM-Investment-Solutions--Year-Round--_R20261339-1",
     "source": "workday",
     "first_seen": "2026-11-25",
-    "posted_at": "2026-11-25",
+    "posted_at": "2026-11-26",
+    "active": true
+  },
+  "workday:baird:R20261355": {
+    "id": "workday:baird:R20261355",
+    "company": "Baird",
+    "title": "Internship - Investment Banking Analyst, Real Estate (Summer 2028)",
+    "location": "VA-Tysons Corner",
+    "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1",
+    "source": "workday",
+    "first_seen": "2026-12-02",
+    "posted_at": "2026-12-02",
+    "active": true
+  },
+  "workday:baird:R20261356": {
+    "id": "workday:baird:R20261356",
+    "company": "Baird",
+    "title": "Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028)",
+    "location": "NC-Charlotte",
+    "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356",
+    "source": "workday",
+    "first_seen": "2026-12-02",
+    "posted_at": "2026-12-02",
+    "active": true
+  },
+  "workday:baird:R20261359": {
+    "id": "workday:baird:R20261359",
+    "company": "Baird",
+    "title": "Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028)",
+    "location": "WI-Milwaukee",
+    "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Investment-Banking-Analyst--Equity-Private-Capital-Advisory--Summer-2028-_R20261359-1",
+    "source": "workday",
+    "first_seen": "2026-12-02",
+    "posted_at": "2026-12-02",
     "active": true
   },
   "workday:baird:R2026883": {
@@ -2449,7 +2493,7 @@
     "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-Internship-Program---Red-Seat-Ventures---New-York_R50034270",
     "source": "workday",
     "first_seen": "2026-11-24",
-    "posted_at": "2026-11-18",
+    "posted_at": "2026-11-19",
     "active": true
   },
   "workday:fti-consulting:JR260336": {
