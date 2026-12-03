@@ -1052,7 +1052,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1",
     "source": "workday",
     "first_seen": "2026-12-02",
-    "posted_at": "2026-12-01",
+    "posted_at": "2026-12-03",
     "active": true
   },
   "workday:baird:R20261356": {
@@ -1063,7 +1063,7 @@
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356",
     "source": "workday",
     "first_seen": "2026-12-02",
-    "posted_at": "2026-12-01",
+    "posted_at": "2026-12-03",
     "active": true
   },
   "workday:baird:R20261359": {
@@ -1075,6 +1075,17 @@
     "source": "workday",
     "first_seen": "2026-12-02",
     "posted_at": "2026-12-01",
+    "active": true
+  },
+  "workday:baird:R20261369": {
+    "id": "workday:baird:R20261369",
+    "company": "Baird",
+    "title": "Internship - Investment Banking Analyst, Defense & Government ( Tysons Corner, VA Summer 2028)",
+    "location": "VA-Tysons Corner",
+    "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Defense---Government---Tysons-Corner--VA-Summer-2028-_R20261369-1",
+    "source": "workday",
+    "first_seen": "2026-12-03",
+    "posted_at": "2026-12-03",
     "active": true
   },
   "workday:baird:R2026883": {
