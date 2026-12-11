@@ -652,7 +652,7 @@
     "id": "workday:baird:R20261011",
     "company": "Baird",
     "title": "Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)",
-    "location": "2 Locations",
+    "location": "IL-Chicago; WI-Milwaukee; United States of America",
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1",
     "source": "workday",
     "first_seen": "2026-12-02",
@@ -954,7 +954,7 @@
     "source": "workday",
     "first_seen": "2026-10-27",
     "posted_at": "2026-10-28",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261248": {
     "id": "workday:baird:R20261248",
@@ -1092,7 +1092,7 @@
     "id": "workday:baird:R20261397",
     "company": "Baird",
     "title": "Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028)",
-    "location": "2 Locations",
+    "location": "NY-New York; IL-Chicago; United States of America",
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/NY-New-York/Internship---Investment-Banking-Analyst--Debt-Advisory--New-York-and-Chicago--Summer-2028-_R20261397-1",
     "source": "workday",
     "first_seen": "2026-12-10",
@@ -2779,7 +2779,7 @@
     "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/San-Francisco-CA-USA/Summer-2027-Financial-Analyst--Class-of-2028---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R2915",
     "source": "workday",
     "first_seen": "2026-09-14",
-    "posted_at": "2026-12-10",
+    "posted_at": "2026-12-11",
     "active": true
   },
   "workday:houlihan-lokey:R3096": {
