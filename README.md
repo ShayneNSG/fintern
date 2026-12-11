@@ -59,7 +59,7 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Investment Banking Analyst, Defense, Space & Government ( Tysons Corner, VA Summer 2028) | VA-Tysons Corner | 2026-12-04 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Defense---Government---Tysons-Corner--VA-Summer-2028-_R20261369-1) |
 | Baird | Internship - Investment Banking Analyst, Real Estate (Summer 2028) | VA-Tysons Corner | 2026-12-03 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/VA-Tysons-Corner/Internship---Investment-Banking-Analyst--Real-Estate--Summer-2028-_R20261355-1) |
 | Baird | Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028) | NC-Charlotte | 2026-12-03 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/NC-Charlotte/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356) |
-| Baird | Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028) | 2 Locations | 2026-12-01 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1) |
+| Baird | Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028) | IL-Chicago; WI-Milwaukee; United States of America | 2026-12-01 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/IL-Chicago/Internship---Investment-Banking-Analyst--Chicago--IL-and-Milwaukee--WI--Summer-2028-_R20261011-1) |
 | Baird | Internship - Investment Banking Analyst, Equity Private Capital Advisory (Summer 2028) | WI-Milwaukee | 2026-12-01 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Investment-Banking-Analyst--Equity-Private-Capital-Advisory--Summer-2028-_R20261359-1) |
 | Robinhood | Financial Analyst Intern (Summer 2027) | New York, NY | 2026-12-01 9:30 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
 | Robinhood | Corporate Treasury Operations Intern (Summer 2027) | New York, NY; Washington, DC | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
@@ -146,4 +146,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-11 2:07 PM PT. 94 active postings.
+Last updated: 2026-12-11 2:38 PM PT. 94 active postings.
