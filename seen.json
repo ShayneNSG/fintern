@@ -2417,7 +2417,7 @@
     "source": "workday",
     "first_seen": "2026-12-07",
     "posted_at": "2026-12-07",
-    "active": true
+    "active": false
   },
   "workday:capital-one:R1006809": {
     "id": "workday:capital-one:R1006809",
