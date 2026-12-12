@@ -2559,7 +2559,7 @@
     "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-Internship-Program---Red-Seat-Ventures---New-York_R50034270",
     "source": "workday",
     "first_seen": "2026-11-24",
-    "posted_at": "2026-11-18",
+    "posted_at": "2026-11-19",
     "active": true
   },
   "workday:fti-consulting:JR260336": {
@@ -3561,7 +3561,7 @@
     "source": "workday",
     "first_seen": "2026-11-06",
     "posted_at": null,
-    "active": true
+    "active": false
   },
   "workday:pjt-partners:XMLNAME-2027-Summer-Analyst--Corporate-Rotational--London_R0003512": {
     "id": "workday:pjt-partners:XMLNAME-2027-Summer-Analyst--Corporate-Rotational--London_R0003512",
