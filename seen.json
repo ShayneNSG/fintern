@@ -5983,6 +5983,94 @@
     "posted_at": "2026-10-02",
     "active": false
   },
+  "workday:td-bank:R_1526976": {
+    "id": "workday:td-bank:R_1526976",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program – Global Markets Sales, Trading (New York)",
+    "location": "New York, New York",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Global-Markets-Sales--Trading--New-York-_R_1526976-1",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527132": {
+    "id": "workday:td-bank:R_1527132",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program - Investment Banking, Generalist (New York)",
+    "location": "New York, New York",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Generalist--New-York-_R_1527132",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527370": {
+    "id": "workday:td-bank:R_1527370",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program - Corporate Banking (New York)",
+    "location": "New York, New York",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Corporate-Banking--New-York-_R_1527370",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527378": {
+    "id": "workday:td-bank:R_1527378",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program - Investment Banking, Healthcare (New York)",
+    "location": "New York, New York",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Healthcare--New-York-_R_1527378",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527391": {
+    "id": "workday:td-bank:R_1527391",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program - Capital Markets (New York)",
+    "location": "New York, New York",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Capital-Markets--New-York-_R_1527391",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527537": {
+    "id": "workday:td-bank:R_1527537",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program – Investment Banking, Consumer (San Francisco)",
+    "location": "San Francisco, California",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/San-Francisco-California/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Consumer--San-Francisco-_R_1527537",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527538": {
+    "id": "workday:td-bank:R_1527538",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program - Investment Banking, Healthcare (San Francisco)",
+    "location": "San Francisco, California",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/San-Francisco-California/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Healthcare--San-Francisco-_R_1527538",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
+  "workday:td-bank:R_1527539": {
+    "id": "workday:td-bank:R_1527539",
+    "company": "TD Bank",
+    "title": "2028 Summer Analyst Program - M&A (Dallas)",
+    "location": "Dallas, Texas",
+    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dallas-Texas/XMLNAME-2028-Summer-Analyst-Program---M-A--Dallas-_R_1527539",
+    "source": "workday",
+    "first_seen": "2026-12-14",
+    "posted_at": "2026-12-14",
+    "active": true
+  },
   "workday:wells-fargo:R-555489": {
     "id": "workday:wells-fargo:R-555489",
     "company": "Wells Fargo",
