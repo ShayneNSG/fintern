@@ -657,7 +657,7 @@
     "source": "workday",
     "first_seen": "2026-12-02",
     "posted_at": "2026-12-02",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261018": {
     "id": "workday:baird:R20261018",
@@ -1053,7 +1053,7 @@
     "source": "workday",
     "first_seen": "2026-12-02",
     "posted_at": "2026-12-04",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261356": {
     "id": "workday:baird:R20261356",
@@ -1064,7 +1064,7 @@
     "source": "workday",
     "first_seen": "2026-12-02",
     "posted_at": "2026-12-04",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261359": {
     "id": "workday:baird:R20261359",
@@ -1075,7 +1075,7 @@
     "source": "workday",
     "first_seen": "2026-12-02",
     "posted_at": "2026-12-02",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261369": {
     "id": "workday:baird:R20261369",
@@ -1086,7 +1086,7 @@
     "source": "workday",
     "first_seen": "2026-12-03",
     "posted_at": "2026-12-05",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261397": {
     "id": "workday:baird:R20261397",
