@@ -51,6 +51,7 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| Guggenheim | 2028 Guggenheim Securities Investment Banking Summer Analyst – New York Financial Sponsors Advisory (“FSA”) | New York City, NY – U.S. | 2026-12-16 | [Apply](https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Financial-Sponsors-Advisory---FSA--_15016) |
 | Stout | 2028 Investment Banking Summer Analyst | Not listed | 2026-12-15 | [Apply](https://stout.wd5.myworkdayjobs.com/Stout-Careers-URL/job/Chicago-IL/XMLNAME-2028-Investment-Banking-Summer-Analyst_r2283-2) |
 | TD Bank | 2028 Summer Analyst Program – Global Markets Sales, Trading (New York) | New York, New York | 2026-12-14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Global-Markets-Sales--Trading--New-York-_R_1526976-1) |
 | TD Bank | 2028 Summer Analyst Program - Investment Banking, Generalist (New York) | New York, New York | 2026-12-14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Generalist--New-York-_R_1527132) |
@@ -143,4 +144,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-16 11:37 AM PT. 91 active postings.
+Last updated: 2026-12-16 12:07 PM PT. 92 active postings.
