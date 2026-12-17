@@ -142,6 +142,17 @@
     "posted_at": "2026-04-13T16:32:35-04:00",
     "active": false
   },
+  "greenhouse:stripe:8496305": {
+    "id": "greenhouse:stripe:8496305",
+    "company": "Stripe",
+    "title": "Finance & Strategy Intern",
+    "location": "San Francisco, New York",
+    "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+    "source": "greenhouse",
+    "first_seen": "2026-12-17",
+    "posted_at": "2026-12-17T13:01:49-05:00",
+    "active": true
+  },
   "greenhouse:xai:5255113007": {
     "id": "greenhouse:xai:5255113007",
     "company": "xAI",
