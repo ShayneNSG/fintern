@@ -80,7 +80,6 @@ Want a company added? Open a PR against `companies.json`.
 | Guggenheim | 2028 Guggenheim Securities Investment Banking Summer Analyst - Richmond Healthcare | Richmond, VA – U.S. | 2026-12-01 | [Apply](https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers_Campus/job/Richmond-VA--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---Richmond-Healthcare_14979) |
 | Santander | 2028 Markets (Sales & Trading) Summer Analyst Program | Madison Ave Corp | 2026-11-30 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2028-Markets--Sales---Trading--Summer-Analyst-Program_Req1638400) |
 | BMO | Global Markets Summer Analyst 2028 Internship - New York | New York, NY, USA | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Summer-Analyst-2028-Internship---New-York_R260032927-1) |
-| Blackstone | 2027 Corporate Affairs Summer Analyst | New York | 2026-12-01 | [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Corporate-Affairs-Summer-Analyst_46534) |
 | BMO | Global Markets Technical Summer Analyst 2028 Internship - New York | New York, NY, USA | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926) |
 | BMO | Commercial Credit Analyst Internship - Minneapolis, MN (Summer 2027)- Rising Juniors Only | Minneapolis, MN, USA | 2026-11-19 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Commercial-Credit-Analyst-Internship---Minneapolis--MN--Summer-2027---Rising-Juniors-Only_R260032076-1) |
 | BMO | Middle Market M&A Internship - Minneapolis, MN (Summer 2028) | Minneapolis, MN, USA | 2026-11-17 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Minneapolis-MN-USA/Middle-Market-M-A-Internship---Minneapolis--MN--Summer-2028-_R260031876-2) |
@@ -144,4 +143,4 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship - Equity Asset Management Research Analyst, Growth Team (Summer 2027) | WI-Milwaukee | 2026-08-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Equity-Asset-Management-Research-Analyst--Growth-Team--Summer-2027-_R2026914-1) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-17 3:07 AM PT. 92 active postings.
+Last updated: 2026-12-17 3:37 AM PT. 91 active postings.
