@@ -51,8 +51,16 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| PJT Partners | 2028 Summer Analyst – Strategic Advisory (Capital Markets) | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Capital-Markets-_R0003629) |
+| PJT Partners | 2028 Summer Analyst - PJT Camberview (New York) | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---PJT-Camberview--New-York-_R0003630) |
+| PJT Partners | 2028 Summer Analyst - PJT Camberview (San Francisco) | San Francisco | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---PJT-Camberview--San-Francisco-_R0003631) |
+| PJT Partners | 2028 Summer Analyst – Private Capital Solutions | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Private-Capital-Solutions_R0003633) |
+| PJT Partners | 2028 Summer Analyst – Strategic Advisory (New York) | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--New-York-_R0003627) |
+| PJT Partners | 2028 Summer Analyst - Strategic Advisory (Boston) | Boston | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/Boston/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Boston-_R0003626) |
+| PJT Partners | 2028 Summer Analyst – Park Hill Real Estate | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632) |
+| PJT Partners | 2028 Summer Analyst - Strategic Advisory (San Francisco) | San Francisco | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--San-Francisco-_R0003628) |
+| PJT Partners | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Restructuring---Special-Situations_R0003624-2) |
 | Stripe | Finance & Strategy Intern | San Francisco, New York | 2026-12-17 10:01 AM PT | [Apply](https://stripe.com/jobs/search?gh_jid=8496305) |
-| Stout | 2028 Investment Banking Summer Analyst | Not listed | 2026-12-16 | [Apply](https://stout.wd5.myworkdayjobs.com/Stout-Careers-URL/job/Chicago-IL/XMLNAME-2028-Investment-Banking-Summer-Analyst_r2283-2) |
 | Piper Sandler | Equity Research Intern - Healthcare Biotechnology | Chicago, IL | 2026-12-16 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Equity-Research-Intern---Healthcare-Biotechnology_R-100837) |
 | Guggenheim | 2028 Guggenheim Securities Investment Banking Summer Analyst – New York Financial Sponsors Advisory (“FSA”) | New York City, NY – U.S. | 2026-12-16 | [Apply](https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Financial-Sponsors-Advisory---FSA--_15016) |
 | TD Bank | 2028 Summer Analyst Program – Global Markets Sales, Trading (New York) | New York, New York | 2026-12-14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Global-Markets-Sales--Trading--New-York-_R_1526976-1) |
@@ -143,4 +151,4 @@ Want a company added? Open a PR against `companies.json`.
 | Robinhood | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) | Menlo Park, CA | 2026-09-14 5:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-18 1:07 PM PT. 91 active postings.
+Last updated: 2026-12-18 1:36 PM PT. 99 active postings.

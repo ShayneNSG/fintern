@@ -3640,6 +3640,83 @@
     "posted_at": null,
     "active": false
   },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---PJT-Camberview--New-York-_R0003630": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---PJT-Camberview--New-York-_R0003630",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst - PJT Camberview (New York)",
+    "location": "New York",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---PJT-Camberview--New-York-_R0003630",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---PJT-Camberview--San-Francisco-_R0003631": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---PJT-Camberview--San-Francisco-_R0003631",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst - PJT Camberview (San Francisco)",
+    "location": "San Francisco",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---PJT-Camberview--San-Francisco-_R0003631",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst – Park Hill Real Estate",
+    "location": "New York",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Private-Capital-Solutions_R0003633": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Private-Capital-Solutions_R0003633",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst – Private Capital Solutions",
+    "location": "New York",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Private-Capital-Solutions_R0003633",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Restructuring---Special-Situations_R0003624-2": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Restructuring---Special-Situations_R0003624-2",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst - Restructuring & Special Situations",
+    "location": "New York",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Restructuring---Special-Situations_R0003624-2",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Boston-_R0003626": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Boston-_R0003626",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst - Strategic Advisory (Boston)",
+    "location": "Boston",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/Boston/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Boston-_R0003626",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Capital-Markets-_R0003629": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Capital-Markets-_R0003629",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst – Strategic Advisory (Capital Markets)",
+    "location": "New York",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Capital-Markets-_R0003629",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
   "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Houston-_R0003592": {
     "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Houston-_R0003592",
     "company": "PJT Partners",
@@ -3650,6 +3727,28 @@
     "first_seen": "2026-11-04",
     "posted_at": null,
     "active": false
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--New-York-_R0003627": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--New-York-_R0003627",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst – Strategic Advisory (New York)",
+    "location": "New York",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--New-York-_R0003627",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
+  },
+  "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--San-Francisco-_R0003628": {
+    "id": "workday:pjt-partners:XMLNAME-2028-Summer-Analyst---Strategic-Advisory--San-Francisco-_R0003628",
+    "company": "PJT Partners",
+    "title": "2028 Summer Analyst - Strategic Advisory (San Francisco)",
+    "location": "San Francisco",
+    "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--San-Francisco-_R0003628",
+    "source": "workday",
+    "first_seen": "2026-12-18",
+    "posted_at": null,
+    "active": true
   },
   "workday:pwc:384738WD": {
     "id": "workday:pwc:384738WD",
@@ -5409,7 +5508,7 @@
     "source": "workday",
     "first_seen": "2026-12-16",
     "posted_at": "2026-12-16",
-    "active": true
+    "active": false
   },
   "workday:stout:r322": {
     "id": "workday:stout:r322",
