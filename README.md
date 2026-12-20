@@ -61,7 +61,7 @@ Want a company added? Open a PR against `companies.json`.
 | PJT Partners | 2028 Summer Analyst – Strategic Advisory (New York) | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--New-York-_R0003627) |
 | PJT Partners | 2028 Summer Analyst - Strategic Advisory (San Francisco) | San Francisco | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--San-Francisco-_R0003628) |
 | Stripe | Finance & Strategy Intern | San Francisco, New York | 2026-12-17 10:01 AM PT | [Apply](https://stripe.com/jobs/search?gh_jid=8496305) |
-| Piper Sandler | Equity Research Intern - Healthcare Biotechnology | Chicago, IL | 2026-12-16 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Equity-Research-Intern---Healthcare-Biotechnology_R-100837) |
+| Piper Sandler | Equity Research Intern - Healthcare Biotechnology | Chicago, IL | 2026-12-17 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Equity-Research-Intern---Healthcare-Biotechnology_R-100837) |
 | Guggenheim | 2028 Guggenheim Securities Investment Banking Summer Analyst – New York Financial Sponsors Advisory (“FSA”) | New York City, NY – U.S. | 2026-12-16 | [Apply](https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Financial-Sponsors-Advisory---FSA--_15016) |
 | TD Bank | 2028 Summer Analyst Program – Global Markets Sales, Trading (New York) | New York, New York | 2026-12-14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Global-Markets-Sales--Trading--New-York-_R_1526976-1) |
 | TD Bank | 2028 Summer Analyst Program - Investment Banking, Generalist (New York) | New York, New York | 2026-12-14 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Generalist--New-York-_R_1527132) |
@@ -151,4 +151,4 @@ Want a company added? Open a PR against `companies.json`.
 | Robinhood | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) | Menlo Park, CA | 2026-09-14 5:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-19 4:37 PM PT. 99 active postings.
+Last updated: 2026-12-19 5:07 PM PT. 99 active postings.
