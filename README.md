@@ -100,7 +100,7 @@ Want a company added? Open a PR against `companies.json`.
 | Santander | 2028 Investment Banking Summer Analyst - Los Angeles | UCM - Los Angeles | 2026-11-30 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---Los-Angeles/XMLNAME-2028-Investment-Banking-Summer-Analyst---Los-Angeles_Req1636509) |
 | Santander | 2028 Investment Banking Summer Analyst Program – San Francisco | UCM - San Francisco | 2026-11-30 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program---San-Francisco_Req1636519) |
 | Fox | Summer 2027 FOX Internship Program - Red Seat Ventures - New York | New York, New York, USA | 2026-11-18 | [Apply](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-Internship-Program---Red-Seat-Ventures---New-York_R50034270) |
-| Bain Capital | 2028 Summer Analyst, Path into Private Equity | Boston | 2026-11-24 | [Apply](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1) |
+| Bain Capital | 2028 Summer Analyst, Path into Private Equity | Boston | 2026-11-23 | [Apply](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1) |
 | Bain Capital | 2028 Special Situations Summer Analyst | Boston | 2026-11-21 | [Apply](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440) |
 | Bain Capital | 2028 Credit Summer Analyst | Boston | 2026-11-21 | [Apply](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Credit-Summer-Analyst_REQ_108450) |
 | Bain Capital | 2028 Real Estate Summer Analyst | Boston | 2026-11-21 | [Apply](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454) |
@@ -151,4 +151,4 @@ Want a company added? Open a PR against `companies.json`.
 | Robinhood | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) | Menlo Park, CA | 2026-09-14 5:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-21 12:36 AM PT. 99 active postings.
+Last updated: 2026-12-21 1:07 AM PT. 99 active postings.
