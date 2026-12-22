@@ -136,7 +136,7 @@ Want a company added? Open a PR against `companies.json`.
 | PwC | Consultant Confirmé Conformité & Contrôle Interne - Entreprises d'Investissement F/H | Neuilly-sur-Seine | 2026-10-21 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Neuilly-sur-Seine/Consultant-Confirm-Conformit---Contrle-Interne---Entreprises-d-Investissement-F-H_769040WD) |
 | Baird | Internship – Private Wealth Management (Durango, CO Summer 2027) | CO-Durango | 2026-10-19 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/CO-Durango/Internship---Private-Wealth-Management--Durango--CO-Summer-2027-_R20261183-1) |
 | Baird | Internship – Private Wealth Management (Butler, PA Summer 2027) | PA-Butler | 2026-10-08 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/PA-Butler/Internship---Private-Wealth-Management--Butler--PA-Summer-2027-_R20261132-1) |
-| Raymond James | 2028 Investment Banking Summer Analyst Program Multiple Locations | Not listed | 2026-12-21 | [Apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program-Multiple-Locations_R-0014150) |
+| Raymond James | 2028 Investment Banking Summer Analyst Program Multiple Locations | Not listed | 2026-12-22 | [Apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program-Multiple-Locations_R-0014150) |
 | Baird | Internship – Private Wealth Management (Columbus, IN Summer 2027) | IN-Columbus | 2026-10-06 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/IN-Columbus/Internship---Private-Wealth-Management--Columbus--IN-Summer-2027-_R20261116) |
 | xAI | Spring 2027 Business Operations Internship/Co-op | Austin, TX; New York, NY; Palo Alto, CA | 2026-10-02 12:15 PM PT | [Apply](https://job-boards.greenhouse.io/xai/jobs/5255113007) |
 | xAI | Summer 2027 Business Operations Internship/Co-op | Austin, TX; New York, NY; Palo Alto, CA | 2026-10-02 12:15 PM PT | [Apply](https://job-boards.greenhouse.io/xai/jobs/5255116007) |
@@ -154,4 +154,4 @@ Want a company added? Open a PR against `companies.json`.
 | Oliver Wyman (Marsh McLennan) | Government Health Consulting Informatics Summer Intern - College Program 2027 | 2 Locations | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-21 4:07 PM PT. 102 active postings.
+Last updated: 2026-12-21 4:31 PM PT. 102 active postings.
