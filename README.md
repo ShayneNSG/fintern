@@ -51,7 +51,7 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| Houlihan Lokey | Summer 2027 Financial Analyst (Class of 2028), Transaction Advisory Services – Financial Due Diligence - New York | New York, NY, USA | 2026-12-22 | [Apply](https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/Summer-2027-Financial-Analyst--Class-of-2028---Transaction-Advisory-Services---Financial-Due-Diligence---Multiple-Locations_R2918) |
+| Houlihan Lokey | Summer 2027 Financial Analyst (Class of 2028), Transaction Advisory Services – Financial Due Diligence - New York | New York, NY, USA | 2026-12-21 | [Apply](https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/Summer-2027-Financial-Analyst--Class-of-2028---Transaction-Advisory-Services---Financial-Due-Diligence---Multiple-Locations_R2918) |
 | PJT Partners | 2028 Summer Analyst - PJT Camberview (New York) | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---PJT-Camberview--New-York-_R0003630) |
 | PJT Partners | 2028 Summer Analyst - PJT Camberview (San Francisco) | San Francisco | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/San-Francisco/XMLNAME-2028-Summer-Analyst---PJT-Camberview--San-Francisco-_R0003631) |
 | PJT Partners | 2028 Summer Analyst – Park Hill Real Estate | New York | 2026-12-18 | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632) |
@@ -146,10 +146,10 @@ Want a company added? Open a PR against `companies.json`.
 | Baird | Internship – Wealth Planning (Year-Round) | WI-Milwaukee | 2026-09-23 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/WI-Milwaukee/Internship---Wealth-Planning--Year-Round-_R20261027-2) |
 | Baird | Internship – Private Wealth Management (Owensboro, KY Summer 2027) | KY-Owensboro | 2026-09-22 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/KY-Owensboro/Internship---Private-Wealth-Management--Owensboro--KY-Summer-2027-_R20261051) |
 | Baird | Internship – Private Wealth Management (Dayton, OH Summer 2027) | OH-Miamisburg | 2026-09-18 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/OH-Miamisburg/Internship---Private-Wealth-Management--Dayton--OH-Summer-2027-_R20261039) |
-| Houlihan Lokey | Summer 2027 Financial Analyst (Class of 2028), Portfolio Valuation and Fund Advisory Services - San Francisco | San Francisco, CA, USA | 2026-12-11 | [Apply](https://hl.wd1.myworkdayjobs.com/Campus/job/San-Francisco-CA-USA/Summer-2027-Financial-Analyst--Class-of-2028---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R2915) |
+| Houlihan Lokey | Summer 2027 Financial Analyst (Class of 2028), Portfolio Valuation and Fund Advisory Services - San Francisco | San Francisco, CA, USA | 2026-12-10 | [Apply](https://hl.wd1.myworkdayjobs.com/Campus/job/San-Francisco-CA-USA/Summer-2027-Financial-Analyst--Class-of-2028---Portfolio-Valuation-and-Fund-Advisory-Services---Multiple-Locations_R2915) |
 | Robinhood | Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027) | Menlo Park, CA | 2026-09-14 5:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) |
 | Oliver Wyman (Marsh McLennan) | Government Health Consulting Financial Summer Intern - College Program 2027 | 2 Locations | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
 | Oliver Wyman (Marsh McLennan) | Government Health Consulting Informatics Summer Intern - College Program 2027 | 2 Locations | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-25 1:37 PM PT. 100 active postings.
+Last updated: 2026-12-25 2:07 PM PT. 100 active postings.
