@@ -84,6 +84,7 @@ Want a company added? Open a PR against `companies.json`.
 | TD Bank | 2028 Summer Analyst Program - Investment Banking, Healthcare (San Francisco) | San Francisco, California | 2026-12-15 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/San-Francisco-California/XMLNAME-2028-Summer-Analyst-Program---Investment-Banking--Healthcare--San-Francisco-_R_1527538) |
 | TD Bank | 2028 Summer Analyst Program - M&A (Dallas) | Dallas, Texas | 2026-12-15 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dallas-Texas/XMLNAME-2028-Summer-Analyst-Program---M-A--Dallas-_R_1527539) |
 | Baird | Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028) | 2 Locations | 2026-12-10 | [Apply](https://baird.wd1.myworkdayjobs.com/Careers/job/NY-New-York/Internship---Investment-Banking-Analyst--Debt-Advisory--New-York-and-Chicago--Summer-2028-_R20261397-1) |
+| Capital One | Investment Banking Summer Internship Analyst - TripleTree - Summer 2028 | Bloomington, MN; New York, NY; United States of America | 2026-12-31 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1) |
 | Robinhood | Financial Analyst Intern (Summer 2027) | New York, NY | 2026-12-01 9:30 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
 | Robinhood | Corporate Treasury Operations Intern (Summer 2027) | New York, NY; Washington, DC | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
 | Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | 2026-12-01 12:00 AM PT | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
@@ -160,4 +161,4 @@ Want a company added? Open a PR against `companies.json`.
 | Oliver Wyman (Marsh McLennan) | Government Health Consulting Informatics Summer Intern - College Program 2027 | 2 Locations | 2026-12-22 | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-31 12:37 PM PT. 108 active postings.
+Last updated: 2026-12-31 1:06 PM PT. 109 active postings.
