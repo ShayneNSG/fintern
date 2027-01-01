@@ -6675,5 +6675,38 @@
     "first_seen": "2026-12-01",
     "posted_at": "2026-12-02",
     "active": true
+  },
+  "workday:wells-fargo:R-592632": {
+    "id": "workday:wells-fargo:R-592632",
+    "company": "Wells Fargo",
+    "title": "2028 Corporate Banking Summer Internship – Early Careers",
+    "location": "NEW YORK, NY; CHARLOTTE, NC; United States of America",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers_R-592632-1",
+    "source": "workday",
+    "first_seen": "2027-01-01",
+    "posted_at": "2027-01-01",
+    "active": true
+  },
+  "workday:wells-fargo:R-592833": {
+    "id": "workday:wells-fargo:R-592833",
+    "company": "Wells Fargo",
+    "title": "2028 Markets Summer Analyst Program - Early Careers",
+    "location": "NEW YORK, NY; CHARLOTTE, NC; HOUSTON, TX; United States of America",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833",
+    "source": "workday",
+    "first_seen": "2027-01-01",
+    "posted_at": "2027-01-01",
+    "active": true
+  },
+  "workday:wells-fargo:R-592847": {
+    "id": "workday:wells-fargo:R-592847",
+    "company": "Wells Fargo",
+    "title": "2028 Commercial Real Estate Summer Analyst Program - Early Careers",
+    "location": "NEW YORK, NY; CHARLOTTE, NC; DALLAS, TX; CHICAGO, IL; United States of America",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Commercial-Real-Estate-Summer-Analyst-Program---Early-Careers_R-592847",
+    "source": "workday",
+    "first_seen": "2027-01-01",
+    "posted_at": "2027-01-01",
+    "active": true
   }
 }
