@@ -51,10 +51,10 @@ Want a company added? Open a PR against `companies.json`.
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| Wells Fargo | 2028 Corporate Banking Summer Internship – Early Careers (Houston) | HOUSTON, TX | 2027-01-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/HOUSTON-TX/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers--Houston-_R-592623-1) |
 | Wells Fargo | 2028 Corporate Banking Summer Internship – Early Careers | NEW YORK, NY; CHARLOTTE, NC; United States of America | 2027-01-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers_R-592632-1) |
 | Wells Fargo | 2028 Markets Summer Analyst Program - Early Careers | NEW YORK, NY; CHARLOTTE, NC; HOUSTON, TX; United States of America | 2027-01-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833) |
 | Wells Fargo | 2028 Commercial Real Estate Summer Analyst Program - Early Careers | NEW YORK, NY; CHARLOTTE, NC; DALLAS, TX; CHICAGO, IL; United States of America | 2027-01-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Commercial-Real-Estate-Summer-Analyst-Program---Early-Careers_R-592847) |
-| Wells Fargo | 2028 Corporate Banking Summer Internship – Early Careers (Houston) | HOUSTON, TX | 2027-01-01 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/HOUSTON-TX/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers--Houston-_R-592623-1) |
 | Blackstone | 2028 Blackstone BXMA Absolute Return Summer Analyst | New York | 2026-12-28 | [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-BXMA-Absolute-Return-Summer-Analyst_46752) |
 | Blackstone | 2028 Blackstone Tactical Opportunities, Summer Analyst | New York | 2026-12-28 | [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Tactical-Opportunities--Summer-Analyst_46756) |
 | Blackstone | 2028 Blackstone Real Estate ICS Summer Analyst | New York | 2026-12-28 | [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-ICS-Summer-Analyst_46770) |
@@ -165,4 +165,4 @@ Want a company added? Open a PR against `companies.json`.
 | Oliver Wyman (Marsh McLennan) | Government Health Consulting Informatics Summer Intern - College Program 2027 | 2 Locations | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | 2026-09-08 3:28 PM PT | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-Last updated: 2026-12-31 11:07 PM PT. 113 active postings.
+Last updated: 2026-12-31 11:37 PM PT. 113 active postings.
