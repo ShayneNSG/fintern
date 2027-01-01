@@ -5673,7 +5673,7 @@
     "source": "workday",
     "first_seen": "2026-11-24",
     "posted_at": "2026-12-30",
-    "active": true
+    "active": false
   },
   "workday:santander:Req1636519": {
     "id": "workday:santander:Req1636519",
@@ -5684,7 +5684,7 @@
     "source": "workday",
     "first_seen": "2026-11-24",
     "posted_at": "2026-12-30",
-    "active": true
+    "active": false
   },
   "workday:santander:Req1638400": {
     "id": "workday:santander:Req1638400",
@@ -5695,7 +5695,7 @@
     "source": "workday",
     "first_seen": "2026-12-01",
     "posted_at": "2026-11-30",
-    "active": true
+    "active": false
   },
   "workday:stout:r2224": {
     "id": "workday:stout:r2224",
