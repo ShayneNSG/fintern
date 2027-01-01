@@ -96,7 +96,7 @@
     "source": "greenhouse",
     "first_seen": "2026-12-01",
     "posted_at": "2026-12-01T03:00:35-05:00",
-    "active": true
+    "active": false
   },
   "greenhouse:robinhood:8417892": {
     "id": "greenhouse:robinhood:8417892",
@@ -107,7 +107,7 @@
     "source": "greenhouse",
     "first_seen": "2026-12-01",
     "posted_at": "2026-12-01T03:00:35-05:00",
-    "active": true
+    "active": false
   },
   "greenhouse:robinhood:8421830": {
     "id": "greenhouse:robinhood:8421830",
@@ -129,7 +129,7 @@
     "source": "greenhouse",
     "first_seen": "2026-12-01",
     "posted_at": "2026-12-01T12:30:00-05:00",
-    "active": true
+    "active": false
   },
   "greenhouse:sofi:7698678003": {
     "id": "greenhouse:sofi:7698678003",
@@ -822,7 +822,7 @@
     "source": "workday",
     "first_seen": "2026-10-01",
     "posted_at": "2026-10-02",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261104": {
     "id": "workday:baird:R20261104",
@@ -877,7 +877,7 @@
     "source": "workday",
     "first_seen": "2026-10-05",
     "posted_at": "2026-10-06",
-    "active": true
+    "active": false
   },
   "workday:baird:R20261131": {
     "id": "workday:baird:R20261131",
@@ -1103,7 +1103,7 @@
     "id": "workday:baird:R20261397",
     "company": "Baird",
     "title": "Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028)",
-    "location": "2 Locations",
+    "location": "NY-New York; IL-Chicago; United States of America",
     "url": "https://baird.wd1.myworkdayjobs.com/Careers/job/NY-New-York/Internship---Investment-Banking-Analyst--Debt-Advisory--New-York-and-Chicago--Summer-2028-_R20261397-1",
     "source": "workday",
     "first_seen": "2026-12-10",
@@ -2570,7 +2570,7 @@
     "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1",
     "source": "workday",
     "first_seen": "2026-12-07",
-    "posted_at": "2027-01-01",
+    "posted_at": "2026-12-31",
     "active": true
   },
   "workday:capital-one:R243855": {
@@ -2878,7 +2878,7 @@
     "url": "https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers_Campus/job/New-York-City-NY--US/XMLNAME-2028-Guggenheim-Securities-Investment-Banking-Summer-Analyst---New-York-Financial-Sponsors-Advisory---FSA--_15016",
     "source": "workday",
     "first_seen": "2026-12-16",
-    "posted_at": "2026-12-17",
+    "posted_at": "2026-12-16",
     "active": true
   },
   "workday:guidehouse:44256": {
@@ -3681,7 +3681,7 @@
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Equity-Research-Intern---Healthcare-Biotechnology_R-100837",
     "source": "workday",
     "first_seen": "2026-12-16",
-    "posted_at": "2026-12-17",
+    "posted_at": "2026-12-16",
     "active": true
   },
   "workday:pjt-partners:XMLNAME-2027-Summer-Analyst---Corporate-Rotational-Program_R0003549": {
